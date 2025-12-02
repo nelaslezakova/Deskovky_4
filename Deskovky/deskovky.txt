@@ -1,0 +1,4 @@
+Catan;ano;3
+Carcassonne;ne;2
+Člověče nezlob se;ano;2
+
